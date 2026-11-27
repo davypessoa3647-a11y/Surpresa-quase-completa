@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Alice, com carinho ♡</title>
+
+    <meta name="description" content="Uma pequena surpresa feita especialmente para Alice.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <svg class="svg-definitions" aria-hidden="true" focusable="false">
+        <defs>
+            <linearGradient id="lily-pink" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#fff0f8"></stop>
+                <stop offset="1" stop-color="#e78ab7"></stop>
+            </linearGradient>
+            <linearGradient id="lily-purple" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f8eaff"></stop>
+                <stop offset="1" stop-color="#a77bd0"></stop>
+            </linearGradient>
+            <symbol id="lily-flower" viewBox="0 0 100 100">
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-pink)"></path>
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-purple)" transform="rotate(60 50 55)"></path>
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-pink)" transform="rotate(120 50 55)"></path>
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-purple)" transform="rotate(180 50 55)"></path>
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-pink)" transform="rotate(240 50 55)"></path>
+                <path d="M50 58C35 44 36 20 50 5c14 15 15 39 0 53Z" fill="url(#lily-purple)" transform="rotate(300 50 55)"></path>
+                <circle cx="50" cy="55" r="5" fill="#f3bd62"></circle>
+                <path d="m49 53-8-10m10 11 1-13m1 14 9-9" fill="none" stroke="#b77b35" stroke-linecap="round" stroke-width="1.5"></path>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- Música -->
+    <audio id="musica" autoplay loop preload="auto">
+        <source src="css/assets/assetsmusiclisboa.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn" aria-label="Tocar Lisboa, de ANAVITÓRIA" title="Tocar Lisboa — ANAVITÓRIA">
+        ♫
+    </button>
+    <span id="musicStatus" class="music-status" role="status" aria-live="polite"></span>
+
+    <!-- Abertura -->
+    <header class="hero" id="inicio">
+
+        <div class="floating-hearts" id="hearts"></div>
+        <svg class="lily-decoration hero-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="hero-content reveal">
+
+            <span class="small-title">UMA PEQUENA SURPRESA PARA VOCÊ</span>
+
+            <h1>Para Alice,<br>
+                <span>com carinho.</span>
+            </h1>
+
+            <p>
+                Existem coisas que são difíceis de explicar,
+                mas hoje eu quero tentar.
+            </p>
+
+            <button class="main-btn" onclick="irPara('historia')">
+                Descobrir minha surpresa ♡
+            </button>
+
+            <div class="date">
+                01 • 12 • 2026
+            </div>
+
+        </div>
+
+        <div class="flower-decoration">✿</div>
+
+    </header>
+
+
+    <!-- Nossa história -->
+    <section class="section story" id="historia">
+        <svg class="lily-decoration story-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="section-heading reveal">
+            <span class="eyebrow">CAPÍTULO 01</span>
+            <h2>Como tudo começou...</h2>
+            <p>Algumas pessoas chegam e tornam tudo um pouquinho mais especial.</p>
+        </div>
+
+        <div class="story-content reveal">
+
+            <div class="story-image">
+                <img src="css/assets/1%20foto.jpg" alt="Uma selfie nossa em preto e branco">
+            </div>
+
+            <div class="story-text">
+                <h3>Você se tornou uma das minhas partes favoritas.</h3>
+
+                <p>
+                    Eu não sei exatamente em qual momento isso aconteceu,
+                    mas comecei a perceber que conversar com você fazia
+                    meus dias melhores.
+                </p>
+
+                <p>
+                    Seu jeito, seu carinho e cada pequeno detalhe foram
+                    fazendo você ocupar um espaço muito especial na minha vida.
+                </p>
+
+                <p>
+                    E hoje quero te mostrar um pouquinho do quanto você significa para mim.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Dez motivos -->
+    <section class="section reasons" id="motivos">
+        <svg class="lily-decoration reasons-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="section-heading reveal">
+            <span class="eyebrow">CAPÍTULO 02</span>
+            <h2>10 motivos para gostar de você</h2>
+            <p>E olha que ainda existem muitos outros...</p>
+        </div>
+
+        <div class="reasons-grid">
+
+            <article class="reason-card reveal">
+                <span>01 ♡</span>
+                <h3>Seu sorriso</h3>
+                <p>Porque consegue deixar meus dias mais leves.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>02 ♡</span>
+                <h3>Seu jeitinho</h3>
+                <p>Porque existe algo em você que me encanta.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>03 ♡</span>
+                <h3>Seu carinho</h3>
+                <p>Porque até os pequenos gestos fazem diferença.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>04 ♡</span>
+                <h3>Seu cabelo</h3>
+                <p>Um detalhe que acho simplesmente encantador.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>05 ♡</span>
+                <h3>Sua personalidade</h3>
+                <p>Porque você tem uma maneira única de ser.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>06 ♡</span>
+                <h3>Nossas conversas</h3>
+                <p>Porque sempre encontro um motivo para continuar falando com você.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>07 ♡</span>
+                <h3>Seu olhar</h3>
+                <p>Porque existem detalhes que não precisam de palavras.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>08 ♡</span>
+                <h3>Seu coração</h3>
+                <p>Porque gosto da maneira como você trata as pessoas.</p>
+            </article>
+
+            <article class="reason-card reveal">
+                <span>09 ♡</span>
+                <h3>Você sendo você</h3>
+                <p>Porque não precisa ser diferente para me encantar.</p>
+            </article>
+
+            <article class="reason-card special reveal">
+                <span>10 ♡</span>
+                <h3>Simplesmente Alice</h3>
+                <p>Porque nenhuma lista seria suficiente para explicar tudo.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Galeria -->
+    <section class="section gallery" id="galeria">
+        <svg class="lily-decoration gallery-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="section-heading reveal">
+            <span class="eyebrow">CAPÍTULO 03</span>
+            <h2>Pequenos momentos</h2>
+            <p>Algumas lembranças que merecem ficar guardadas.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+
+            <figure>
+                <img src="css/assets/2%20foto.jpg" alt="Um abraço nosso">
+                <figcaption>Uma pessoa especial ♡</figcaption>
+            </figure>
+
+            <figure>
+                <img src="css/assets/3%20foto.jpg" alt="Alice sorrindo enquanto estamos juntos">
+                <figcaption>Um sorriso inesquecível</figcaption>
+            </figure>
+
+            <figure>
+                <img src="css/assets/4%20foto.jpg" alt="Um momento juntos ao ar livre">
+                <figcaption>Uma lembrança nossa</figcaption>
+            </figure>
+
+        </div>
+
+    </section>
+
+
+    <!-- Carta -->
+    <section class="section letter-section" id="carta">
+        <svg class="lily-decoration letter-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="section-heading reveal">
+            <span class="eyebrow">CAPÍTULO 04</span>
+            <h2>Uma carta para você</h2>
+            <p>Escrevi algumas palavras que gostaria que você lesse.</p>
+        </div>
+
+        <div class="envelope-container reveal">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter">
+                    <h3>Querida Alice,</h3>
+
+                    <p>
+                        Talvez eu não consiga encontrar as palavras
+                        perfeitas para explicar tudo o que sinto.
+                    </p>
+
+                    <p>
+                        Mas quero que saiba que conhecer você foi
+                        uma das coisas mais bonitas que aconteceram comigo.
+                    </p>
+
+                    <p>
+                        Não quero prometer um mundo perfeito.
+                        Quero construir momentos verdadeiros,
+                        compartilhar sorrisos e estar presente
+                        nos dias bons e nos difíceis.
+                    </p>
+
+                    <p>
+                        E, acima de tudo, quero continuar descobrindo
+                        cada detalhe que faz você ser tão especial.
+                    </p>
+
+                    <p class="signature">
+                        Com carinho,<br>
+                        Davy ♡
+                    </p>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+
+            </div>
+
+            <button class="main-btn" id="openLetter">
+                Abrir minha carta ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Pedido -->
+    <section class="proposal" id="pedido">
+        <svg class="lily-decoration proposal-lily" aria-hidden="true"><use href="#lily-flower"></use></svg>
+
+        <div class="proposal-content reveal">
+
+            <span class="eyebrow">CAPÍTULO FINAL</span>
+
+            <div class="proposal-flower" aria-hidden="true">
+                <svg><use href="#lily-flower"></use></svg>
+            </div>
+
+            <h2>Alice, tenho uma pergunta...</h2>
+
+            <p>
+                Depois de tudo isso, existe algo que eu gostaria
+                muito de perguntar.
+            </p>
+
+            <h1>Você aceita namorar comigo?</h1>
+
+            <p class="proposal-date">
+                01 de dezembro de 2026 ♡
+            </p>
+
+            <div class="proposal-buttons">
+
+                <button class="yes-btn" id="yesBtn">
+                    SIM! ♡
+                </button>
+
+                <button class="think-btn" id="thinkBtn">
+                    Quero conversar com você
+                </button>
+
+            </div>
+
+            <div id="answer" class="answer"></div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>Feito com carinho para Alice ♡</p>
+        <span>01 • 12 • 2026</span>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
